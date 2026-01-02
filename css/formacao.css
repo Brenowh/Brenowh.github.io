@@ -1,0 +1,170 @@
+.formacao {
+  background: #000017;
+  padding: 100px 140px;
+  margin-top: 100px;
+}
+.formacao h1 {
+  font-family: "Sora", sans-serif;
+  font-size: 6.25rem;
+  text-transform: uppercase;
+  color: #6364b4;
+  margin: 0;
+}
+.formacao p {
+  font-family: "Urbanist", sans-serif;
+  font-size: 1.8rem;
+  color: #a0a1db;
+  margin-top: 15px;
+}
+.formacao strong {
+  color: #e6e6f4;
+  font-weight: 500;
+}
+.formacao h2 {
+  font-family: "Sora", sans-serif;
+  color: #36378f;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 1.5625rem;
+  letter-spacing: 0.45rem;
+  margin-top: 98px;
+  margin-bottom: 70px;
+}
+.formacao-lista {
+  padding: 20px;
+}
+.formacao-lista h3 {
+  font-family: "Sora", sans-serif;
+  color: #c2c2ea;
+  font-size: 2.5rem;
+}
+.formacao-lista img {
+  max-width: 100%;
+  display: inline-block;
+}
+.formacao-lista p {
+  font-family: "Urbanist", sans-serif;
+  color: #8284ca;
+  font-size: 1.5625rem;
+  max-width: 40ch;
+  margin-left: 61px;
+}
+.formacao-lista li {
+  display: flex;
+  margin-top: 0;
+  margin-bottom: 50px;
+  align-items: center;
+  justify-content: space-between;
+}
+.formacao-lista div {
+  position: relative;
+}
+.formacao-lista h3::before {
+  content: "";
+  position: absolute;
+
+  width: 15px;
+  height: 20px;
+
+  background: linear-gradient(to right, #000124, #494aa1);
+  clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+  top: 15px;
+  left: -20px;
+}
+@media (max-width: 1100px) {
+  .formacao-lista img {
+    margin-left: 70px;
+  }
+}
+@media (max-width: 860px) {
+  .formacao h1 {
+    font-size: 4.5rem;
+  }
+  .formacao p {
+    font-size: 1.5rem;
+  }
+  .formacao h2 {
+    font-size: 1.3rem;
+    letter-spacing: 0.42rem;
+    margin-bottom: 30px;
+  }
+  .formacao-lista {
+    padding: 20px;
+  }
+  .formacao-lista h3 {
+    font-size: 2rem;
+  }
+  .formacao-lista p {
+    margin-left: 30px;
+  }
+  .formacao-lista h3::before {
+    top: 12px;
+  }
+}
+@media (max-width: 740px) {
+  .formacao {
+    padding: 100px;
+  }
+}
+@media (max-width: 570px) {
+  .formacao {
+    padding: 100px 30px;
+  }
+  .formacao h1 {
+    font-size: 3.5rem;
+  }
+  .formacao p {
+    font-size: 1.35rem;
+  }
+  .formacao-lista img {
+    height: 100px;
+  }
+}
+@media (max-width: 450px) {
+  .formacao h1 {
+    font-size: 2.5rem;
+  }
+  .formacao p {
+    font-size: 1rem;
+  }
+  .formacao h2 {
+    font-size: 1rem;
+    letter-spacing: 0.2rem;
+    margin: 0;
+    margin-top: 50px;
+  }
+  .formacao-lista {
+    margin-top: 10px;
+  }
+  .formacao-lista h3 {
+    font-size: 1.5rem;
+  }
+  .formacao-lista h3::before {
+    top: 6px;
+    left: -18px;
+    width: 13px;
+    height: 18px;
+  }
+}
+@media (max-width: 360px){
+  .formacao{
+    padding-top: 70px;
+  margin-top: 30px;
+  }
+  .formacao h1{
+    overflow-wrap: break-word;
+  }
+  .formacao-lista li{
+    flex-direction: column;
+    gap: 20px;
+    
+  }
+  .formacao-lista img{
+    margin: 0;
+  
+    width: 100px;
+  }
+  .formacao-lista p{
+    margin: 10px 0px;
+  }
+}
